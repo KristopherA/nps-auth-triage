@@ -1,6 +1,6 @@
 NPS AUTH TRIAGE - RUNBOOK
 ========================
-Draft 0.1. Script: nps_auth_triage.py, version 0.1.0.
+Script: nps_auth_triage.py, version 0.1.0
 
 1. PURPOSE
 ----------
@@ -44,7 +44,7 @@ review, not proof of an attack.
 5.1 Check the INPUTS section. Make sure that the file names and the detected
     formats are correct.
 5.2 Check the PARAMETERS section. Make sure that the settings are correct.
-5.3 Read the SUMMARY section. It shows the number of findings for each check.
+5.3 Read the SUMMARY section. It shows the count of findings for each check.
 5.4 D1 PASSWORD SPRAYING: one source has failed logins for many different
     users in a short time.
 5.5 D2 REPEATED FAILURES: one user has many failed logins in the repeat
