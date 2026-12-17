@@ -1,0 +1,68 @@
+NPS AUTH TRIAGE REPORT
+======================
+Script version: 0.1.0
+Run time (UTC): 2026-12-16 12:00:00
+
+INPUTS
+  fixtures/spray-csv.log  sha256=76460988f8aaf35ff5d1e32993cf60e464463d93dc2de918d38f97a2e7ca8d22  format=CSV
+  fixtures/repeat-ias.log  sha256=5bf20013fc48dd492caaaa6d2d2102d3c5ae16044d3dcfc2b8a1d060763d1468  format=IAS
+  fixtures/success-after-dts.xml  sha256=37873f9877c1aba199abf3b032b313a35f48b5839296db35e62c476b78a097be  format=DTS XML
+  fixtures/offhours-csv.log  sha256=819e94768001e3b0d8a5bd54c005b46a96d1e05c4573d8247a18c45fa37b3315  format=CSV
+  Records used: 27
+  Time range (UTC): 2026-12-15 08:00:00 to 2026-12-19 10:00:00
+
+PARAMETERS
+  TIMEZONE=UTC
+  WORK_DAYS=Mon,Tue,Wed,Thu,Fri
+  WORK_START=08:00
+  WORK_END=18:00
+  SPRAY_USERS=10
+  SPRAY_WINDOW_MIN=10
+  SPRAY_MAX_FAILS_PER_USER=3
+  REPEAT_FAILS=5
+  REPEAT_WINDOW_MIN=60
+  LOCKOUT_REASONS=account locked out
+
+SUMMARY
+  D1 Password spraying: 1
+  D2 Repeated failures: 1
+  D3 Success after failures: 1
+  D4 Off-hours lockout: 2
+  D5 Off-hours success (context): 2
+  Skipped records: 1
+
+D1 PASSWORD SPRAYING
+  Source         First (UTC)          Last (UTC)           Users  User list
+  -------------  -------------------  -------------------  -----  ------------------------------------------------------------------------------
+  198.51.100.20  2026-12-15 13:00:00  2026-12-15 13:09:00  10     user01, user02, user03, user04, user05, user06, user07, user08, user09, user10
+
+D2 REPEATED FAILURES
+  User  Failures  First (UTC)          Last (UTC)           Sources       Connection
+  ----  --------  -------------------  -------------------  ------------  ----------
+  dave  10        2026-12-15 14:00:00  2026-12-15 14:20:00  203.0.113.30  wired
+
+D3 SUCCESS AFTER FAILURES
+  User  Accepted (UTC)       Failures before  Source        Connection
+  ----  -------------------  ---------------  ------------  ----------
+  dave  2026-12-15 14:25:00  10               203.0.113.30  wired
+
+D4 OFF-HOURS LOCKOUT
+  Time (UTC)           Day  User  Source      Reason  Connection
+  -------------------  ---  ----  ----------  ------  ----------
+  2026-12-15 22:30:00  Tue  erin  192.0.2.10  36      wireless
+  2026-12-19 10:00:00  Sat  gina  192.0.2.10  36      wireless
+
+D5 OFF-HOURS SUCCESS (CONTEXT)
+  Time (UTC)           Day  User   Source      Connection
+  -------------------  ---  -----  ----------  ----------
+  2026-12-15 18:00:00  Tue  iris   192.0.2.10  VPN
+  2026-12-15 19:00:00  Tue  henry  192.0.2.10  VPN
+
+SKIPPED RECORDS
+  fixtures/offhours-csv.log line 7: bad or missing time
+
+CAVEATS
+  Findings are hints for review, not proof of an attack.
+  The script reads files only. It does not connect to a server or change the files.
+  Password values in the logs are never written to this report.
+  Log times without a zone are read as UTC.

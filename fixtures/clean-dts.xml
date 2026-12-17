@@ -1,0 +1,72 @@
+<Events>
+<Event>
+<Timestamp data_type="4">12/15/2026 09:00:00.000</Timestamp>
+<Computer-Name data_type="1">NPS01</Computer-Name>
+<User-Name data_type="1">alice</User-Name>
+<Client-IP-Address data_type="3">192.0.2.10</Client-IP-Address>
+<NAS-Port-Type data_type="0">19</NAS-Port-Type>
+<Packet-Type data_type="0">2</Packet-Type>
+<Reason-Code data_type="0">0</Reason-Code>
+<User-Password data_type="1">SyntheticPwValue1</User-Password>
+</Event>
+<Event>
+<Timestamp data_type="4">12/15/2026 09:05:00.000</Timestamp>
+<Computer-Name data_type="1">NPS01</Computer-Name>
+<User-Name data_type="1">bob</User-Name>
+<Client-IP-Address data_type="3">192.0.2.10</Client-IP-Address>
+<NAS-Port-Type data_type="0">19</NAS-Port-Type>
+<Packet-Type data_type="0">2</Packet-Type>
+<Reason-Code data_type="0">0</Reason-Code>
+<User-Password data_type="1">SyntheticPwValue1</User-Password>
+</Event>
+<Event>
+<Timestamp data_type="4">12/15/2026 09:10:00.000</Timestamp>
+<Computer-Name data_type="1">NPS01</Computer-Name>
+<User-Name data_type="1">carol</User-Name>
+<Client-IP-Address data_type="3">192.0.2.10</Client-IP-Address>
+<NAS-Port-Type data_type="0">19</NAS-Port-Type>
+<Packet-Type data_type="0">2</Packet-Type>
+<Reason-Code data_type="0">0</Reason-Code>
+<User-Password data_type="1">SyntheticPwValue1</User-Password>
+</Event>
+<Event>
+<Timestamp data_type="4">12/15/2026 10:00:00.000</Timestamp>
+<Computer-Name data_type="1">NPS01</Computer-Name>
+<User-Name data_type="1">bob</User-Name>
+<Client-IP-Address data_type="3">192.0.2.10</Client-IP-Address>
+<NAS-Port-Type data_type="0">19</NAS-Port-Type>
+<Packet-Type data_type="0">3</Packet-Type>
+<Reason-Code data_type="0">16</Reason-Code>
+<User-Password data_type="1">SyntheticPwValue1</User-Password>
+</Event>
+<Event>
+<Timestamp data_type="4">12/15/2026 10:01:00.000</Timestamp>
+<Computer-Name data_type="1">NPS01</Computer-Name>
+<User-Name data_type="1">bob</User-Name>
+<Client-IP-Address data_type="3">192.0.2.10</Client-IP-Address>
+<NAS-Port-Type data_type="0">19</NAS-Port-Type>
+<Packet-Type data_type="0">2</Packet-Type>
+<Reason-Code data_type="0">0</Reason-Code>
+<User-Password data_type="1">SyntheticPwValue1</User-Password>
+</Event>
+<Event>
+<Timestamp data_type="4">12/15/2026 11:00:00.000</Timestamp>
+<Computer-Name data_type="1">NPS01</Computer-Name>
+<User-Name data_type="1">carol</User-Name>
+<Client-IP-Address data_type="3">192.0.2.10</Client-IP-Address>
+<NAS-Port-Type data_type="0">15</NAS-Port-Type>
+<Packet-Type data_type="0">1</Packet-Type>
+<Reason-Code data_type="0">0</Reason-Code>
+<User-Password data_type="1">SyntheticPwValue1</User-Password>
+</Event>
+<Event>
+<Timestamp data_type="4">12/15/2026 11:00:01.000</Timestamp>
+<Computer-Name data_type="1">NPS01</Computer-Name>
+<User-Name data_type="1">carol</User-Name>
+<Client-IP-Address data_type="3">192.0.2.10</Client-IP-Address>
+<NAS-Port-Type data_type="0">15</NAS-Port-Type>
+<Packet-Type data_type="0">4</Packet-Type>
+<Reason-Code data_type="0">0</Reason-Code>
+<User-Password data_type="1">SyntheticPwValue1</User-Password>
+</Event>
+</Events>

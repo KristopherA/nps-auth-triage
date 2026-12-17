@@ -1,0 +1,73 @@
+NPS AUTH TRIAGE - RUNBOOK
+========================
+Draft 0.1. Script: nps_auth_triage.py, version 0.1.0.
+
+1. PURPOSE
+----------
+This runbook tells you how to examine exported NPS (RADIUS) logs for suspicious
+authentication activity. The script reads the log files only. It does not
+connect to a server and does not change the files. The findings are hints for
+review, not proof of an attack.
+
+2. BEFORE YOU START
+-------------------
+2.1 Make sure that Python 3.9 or later is installed. Run: python3 --version
+2.2 Get the exported NPS log files. The script reads IAS format, DTS XML
+    format, and database-compatible or CSV exports.
+2.3 Put the log files in a work folder that only authorized persons can read.
+2.4 Optional: copy conf/triage.conf.example to a new file and change the
+    settings. Set TIMEZONE to the time zone of the NPS server if the log times
+    are not in UTC.
+
+3. EXPORT THE LOGS
+------------------
+3.1 On the NPS server, open the Network Policy Server console.
+3.2 Open Accounting, and then open the log file properties.
+3.3 Find the folder of the log files.
+3.4 Copy the log files to the work folder. Do not move or change the original
+    files.
+
+4. RUN THE SCRIPT
+-----------------
+4.1 Open a terminal in the folder that contains nps_auth_triage.py.
+4.2 Run:
+    python3 nps_auth_triage.py LOGFILE [LOGFILE ...] --output report.txt
+4.3 To use a settings file, add: --config FILE
+4.4 Read the exit code:
+    0 = the report was written, and there is no finding for D1 to D4.
+    1 = the report was written, and there is at least one finding for D1 to D4.
+    2 = an input or usage error occurred. Read the error message, correct the
+        problem, and run the script again.
+
+5. READ THE REPORT
+------------------
+5.1 Check the INPUTS section. Make sure that the file names and the detected
+    formats are correct.
+5.2 Check the PARAMETERS section. Make sure that the settings are correct.
+5.3 Read the SUMMARY section. It shows the number of findings for each check.
+5.4 D1 PASSWORD SPRAYING: one source has failed logins for many different
+    users in a short time.
+5.5 D2 REPEATED FAILURES: one user has many failed logins in the repeat
+    window.
+5.6 D3 SUCCESS AFTER FAILURES: a user has an accepted login after many failed
+    logins.
+5.7 D4 OFF-HOURS LOCKOUT: a lockout occurred outside the working hours or on
+    a day that is not a working day.
+5.8 D5 OFF-HOURS SUCCESS: an accepted login occurred outside the working
+    hours. This section gives context only.
+5.9 Read the SKIPPED RECORDS section. It lists the records that the script
+    could not read, with the line numbers.
+
+6. AFTER THE REVIEW
+-------------------
+6.1 Compare each finding with other logs and with the user or the owner of
+    the device.
+6.2 Keep the report and the log files as your procedures tell you.
+6.3 Delete the copies of the log files when you do not need them.
+
+7. LIMITS
+---------
+7.1 The script does not collect logs from a server.
+7.2 The script does not block accounts.
+7.3 The script does not send data to a SIEM.
+7.4 The script does not write password values to the report.

@@ -1,0 +1,8 @@
+Record-Date,Record-Time,Packet-Type,User-Name,Client-IP-Address,NAS-Port-Type,Reason-Code,User-Password
+12/15/2026,09:00:00,2,alice,192.0.2.10,19,0,SyntheticPwValue1
+12/15/2026,09:05:00,2,bob,192.0.2.10,19,0,SyntheticPwValue1
+12/15/2026,09:10:00,2,carol,192.0.2.10,19,0,SyntheticPwValue1
+12/15/2026,10:00:00,3,bob,192.0.2.10,19,16,SyntheticPwValue1
+12/15/2026,10:01:00,2,bob,192.0.2.10,19,0,SyntheticPwValue1
+12/15/2026,11:00:00,1,carol,192.0.2.10,15,0,SyntheticPwValue1
+12/15/2026,11:00:01,4,carol,192.0.2.10,15,0,SyntheticPwValue1

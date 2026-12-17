@@ -1,0 +1,45 @@
+<Event>
+<Timestamp data_type="4">12/15/2026 14:00:00.000</Timestamp>
+<Computer-Name data_type="1">NPS01</Computer-Name>
+<User-Name data_type="1">dave</User-Name>
+<Client-IP-Address data_type="3">203.0.113.30</Client-IP-Address>
+<NAS-Port-Type data_type="0">15</NAS-Port-Type>
+<Packet-Type data_type="0">3</Packet-Type>
+<Reason-Code data_type="0">16</Reason-Code>
+</Event>
+<Event>
+<Timestamp data_type="4">12/15/2026 14:05:00.000</Timestamp>
+<Computer-Name data_type="1">NPS01</Computer-Name>
+<User-Name data_type="1">dave</User-Name>
+<Client-IP-Address data_type="3">203.0.113.30</Client-IP-Address>
+<NAS-Port-Type data_type="0">15</NAS-Port-Type>
+<Packet-Type data_type="0">3</Packet-Type>
+<Reason-Code data_type="0">16</Reason-Code>
+</Event>
+<Event>
+<Timestamp data_type="4">12/15/2026 14:10:00.000</Timestamp>
+<Computer-Name data_type="1">NPS01</Computer-Name>
+<User-Name data_type="1">dave</User-Name>
+<Client-IP-Address data_type="3">203.0.113.30</Client-IP-Address>
+<NAS-Port-Type data_type="0">15</NAS-Port-Type>
+<Packet-Type data_type="0">3</Packet-Type>
+<Reason-Code data_type="0">16</Reason-Code>
+</Event>
+<Event>
+<Timestamp data_type="4">12/15/2026 14:15:00.000</Timestamp>
+<Computer-Name data_type="1">NPS01</Computer-Name>
+<User-Name data_type="1">dave</User-Name>
+<Client-IP-Address data_type="3">203.0.113.30</Client-IP-Address>
+<NAS-Port-Type data_type="0">15</NAS-Port-Type>
+<Packet-Type data_type="0">3</Packet-Type>
+<Reason-Code data_type="0">16</Reason-Code>
+</Event>
+<Event>
+<Timestamp data_type="4">12/15/2026 14:20:00.000</Timestamp>
+<Computer-Name data_type="1">NPS01</Computer-Name>
+<User-Name data_type="1">dave</User-Name>
+<Client-IP-Address data_type="3">203.0.113.30</Client-IP-Address>
+<NAS-Port-Type data_type="0">15</NAS-Port-Type>
+<Packet-Type data_type="0">2</Packet-Type>
+<Reason-Code data_type="0">0</Reason-Code>
+</Event>

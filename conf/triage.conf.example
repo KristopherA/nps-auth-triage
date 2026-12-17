@@ -1,0 +1,20 @@
+# Example settings for nps_auth_triage.py. Copy this file and pass it with --config.
+# Lines that start with # are comments. Each setting is key=value.
+
+# IANA time zone used for the off-hours test. Log times without a zone are read in this zone.
+TIMEZONE=UTC
+# Working days.
+WORK_DAYS=Mon,Tue,Wed,Thu,Fri
+# Working hours: WORK_START is included, WORK_END is excluded.
+WORK_START=08:00
+WORK_END=18:00
+# D1 password spraying: distinct users that fail from one source in the window.
+SPRAY_USERS=10
+SPRAY_WINDOW_MIN=10
+# D1 counts a user only if the user has this many failures or fewer from that source.
+SPRAY_MAX_FAILS_PER_USER=3
+# D2 and D3: failures for one user in the repeat window.
+REPEAT_FAILS=5
+REPEAT_WINDOW_MIN=60
+# D4: comma-separated reason text or reason codes that mark a lockout (36 = account locked out).
+LOCKOUT_REASONS=account locked out,36
